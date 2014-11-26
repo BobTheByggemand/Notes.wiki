@@ -56,8 +56,8 @@ Example:
   46  47  48  49  50
 [torch.DoubleTensor of dimension 2x5x5]
 
-> t2 = torch.sum(t1, 1) -- Sum over first dimension. Result has first dimension reduced to size 1
-> print(t2)
+> t2 = torch.sum(t1, 1) -- Sum over first dimension.
+> print(t2)             -- Result has first dimension reduced to size 1
 (1,.,.) = 
   27  29  31  33  35
   37  39  41  43  45
@@ -66,8 +66,8 @@ Example:
   67  69  71  73  75
 [torch.DoubleTensor of dimension 1x5x5]
 
-> t3 = torch.sum(t1, 2) -- Sum over second dimension. Result has second dimension reduced to size 1
-> print(t3)
+> t3 = torch.sum(t1, 2) -- Sum over second dimension.
+> print(t3)             -- Result has second dimension reduced to size 1
 (1,.,.) = 
    55   60   65   70   75
 
