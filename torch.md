@@ -22,12 +22,11 @@ __concat      __factory     __le          __mod         __newindex__  __tostring
  0  1 -1
 [torch.DoubleTensor of dimension 3x3]
 
-> t2-t3
-(1,.,.) = 
-   0   3   1
-   2   5   6
-   7   7  10
-[torch.DoubleTensor of dimension 1x3x3]
+> t2 - t3
+  0   3   1
+  2   5   6
+  7   7  10
+[torch.DoubleTensor of dimension 3x3]
 
 > t3:repeatTensor(2,1,1)
 (1,.,.) = 
