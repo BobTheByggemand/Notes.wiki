@@ -40,7 +40,7 @@ __concat      __factory     __le          __mod         __newindex__  __tostring
   0  1 -1
 [torch.DoubleTensor of dimension 2x3x3]
 
-> t3m = torch.mean(t3,1)   
+> t3m = torch.mean(t3,1) -- Compute column-wise mean of elements
 > t3m
  1.0000  0.0000  0.3333
 [torch.DoubleTensor of dimension 1x3]
@@ -59,7 +59,7 @@ __concat      __factory     __le          __mod         __newindex__  __tostring
 -1.0000  1.0000 -1.3333
 [torch.DoubleTensor of dimension 3x3]
 
-> t3std = torch.std(t3mavg, 1, true)
+> t3std = torch.std(t3mavg, 1, true) -- Column-wise standard deviation
 > t3std
  0.8165  0.8165  1.2472
 [torch.DoubleTensor of dimension 1x3]
@@ -68,11 +68,20 @@ __concat      __factory     __le          __mod         __newindex__  __tostring
  0.8165  0.8165  1.2472
 [torch.DoubleTensor of dimension 1x3]
 
-> torch.cdiv(t3mavg, t3std:repeatTensor(3,1))
+> t3norm = torch.cdiv(t3mavg, t3std:repeatTensor(3,1)) -- Element-wise division by column-wise std-dev
+> t3norm
  0.0000 -1.2247  1.3363
  1.2247  0.0000 -0.2673
 -1.2247  1.2247 -1.0690
 [torch.DoubleTensor of dimension 3x3]
+
+> t3norm:mean(1) -- Compute mean along dimension 1. I.e. column-wise
+0 0 0
+[torch.DoubleTensor of dimension 1x3]
+
+> t3norm:std(1, true) -- Compute atandard deviation along dimension 1. I.e. column-wise
+ 1.0000  1.0000  1.0000
+[torch.DoubleTensor of dimension 1x3]
 ```
 
 <a name="torch.cumsum"/>
