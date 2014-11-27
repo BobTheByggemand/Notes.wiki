@@ -1,9 +1,155 @@
 # Torch Package #
 
+Example:
+```lua
+> t2 = torch.range(1,9):resize(3,3)
+> t2
+ 1  2  3
+ 4  5  6
+ 7  8  9
+[torch.DoubleTensor of dimension 3x3]
+
+> t2:__    -- <TAB> <TAB>
+__add         __div         __gc          __len         __mul         __pow         __tostring__  
+__add__       __div__       __index       __len__       __mul__       __sub         __unm         
+__call        __eq          __index__     __lt          __newindex    __sub__       __unm__       
+__concat      __factory     __le          __mod         __newindex__  __tostring    
+
+> t3 = torch.Tensor({{1,-1,2},{2,0,0},{0,1,-1}})
+> t3
+ 1 -1  2
+ 2  0  0
+ 0  1 -1
+[torch.DoubleTensor of dimension 3x3]
+
+> t2-t3
+(1,.,.) = 
+   0   3   1
+   2   5   6
+   7   7  10
+[torch.DoubleTensor of dimension 1x3x3]
+
+> t3:repeatTensor(2,1,1)
+(1,.,.) = 
+  1 -1  2
+  2  0  0
+  0  1 -1
+
+(2,.,.) = 
+  1 -1  2
+  2  0  0
+  0  1 -1
+[torch.DoubleTensor of dimension 2x3x3]
+
+> t3m = torch.mean(t3,1)   
+> t3m
+ 1.0000  0.0000  0.3333
+[torch.DoubleTensor of dimension 1x3]
+
+
+> t3m:repeatTensor(3,1)
+ 1.0000  0.0000  0.3333
+ 1.0000  0.0000  0.3333
+ 1.0000  0.0000  0.3333
+[torch.DoubleTensor of dimension 3x3]
+
+> t3mavg = t3 - t3m:repeatTensor(3,1)
+> t3mavg
+ 0.0000 -1.0000  1.6667
+ 1.0000  0.0000 -0.3333
+-1.0000  1.0000 -1.3333
+[torch.DoubleTensor of dimension 3x3]
+
+> t3std = torch.std(t3mavg, 1, true)
+> t3std
+ 0.8165  0.8165  1.2472
+[torch.DoubleTensor of dimension 1x3]
+
+> torch.std(t3, 1, true)   -- Same as std() on t3 minus average vector. (As it should be).
+ 0.8165  0.8165  1.2472
+[torch.DoubleTensor of dimension 1x3]
+
+> torch.cdiv(t3mavg, t3std:repeatTensor(3,1))
+ 0.0000 -1.2247  1.3363
+ 1.2247  0.0000 -0.2673
+-1.2247  1.2247 -1.0690
+[torch.DoubleTensor of dimension 3x3]
+```
+
 <a name="torch.cumsum"/>
 ### [Tensor] cumsum(tensor) ###
 
-See also [sum()](#torch.sum).
+Example:
+```lua
+```
+
+<a name="torch.mean"/>
+### [] mean() ###
+
+Example:
+```lua
+```
+
+<a name="torch.norm"/>
+### [] norm() ###
+
+Example:
+```lua
+```
+
+<a name="torch.std"/>
+### [] std() ###
+
+Example:
+```lua
+```
+
+<a name="torch.cdiv"/>
+### [] cdiv() ###
+
+Example:
+```lua
+```
+
+<a name="torch.repeatTensor"/>
+### [] repeatTensor() ###
+
+Example:
+```lua
+```
+
+<a name="torch.renorm"/>
+### [] renorm() ###
+
+Example:
+```lua
+```
+
+<a name="torch.range"/>
+### [] range() ###
+
+Example:
+```lua
+> t2 = torch.range(1,9):resize(3,3)
+> t2
+ 1  2  3
+ 4  5  6
+ 7  8  9
+[torch.DoubleTensor of dimension 3x3]
+```
+
+<a name="torch.resize"/>
+### [] resize() ###
+
+Example:
+```lua
+> t2 = torch.range(1,9):resize(3,3)
+> t2
+ 1  2  3
+ 4  5  6
+ 7  8  9
+[torch.DoubleTensor of dimension 3x3]
+```
 
 <a name="torch.sum"/>
 ### [number] sum(tensor) ###
