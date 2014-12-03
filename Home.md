@@ -10,7 +10,7 @@ I'm still trying to figure out how to structure stuff...
 
 [Packages](packages)
 
-[Start-up](startup)
+[Start-up](Startup)
 
 [Installation of Caffe in KUbuntu virtual machine](https://github.com/BVLC/caffe/wiki/Ubuntu-14.04-VirtualBox-VM)
 
