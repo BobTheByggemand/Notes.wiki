@@ -1,6 +1,11 @@
 # Lua Packages #
 
-* [lfs](lfs)
 * [image](image)
+* [lfs](lfs)
+* [nn](nn)
 * [sys](sys)
 * [torch](torch)
+
+```lua
+nn.SpatialConvolutionMM()
+```
