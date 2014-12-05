@@ -5,7 +5,3 @@
 * [nn](nn)
 * [sys](sys)
 * [torch](torch)
-
-```lua
-nn.SpatialConvolutionMM()
-```
