@@ -7,5 +7,5 @@
 | [nn](nn) | [Official doc](https://github.com/torch/nn/README.md) |
 | [sys](sys) | [Official doc]() |
 | [torch](torch) | [Official doc]() |
-| [gnuplot](gnuplot) | [Official doc](https://github.com/torch/gnuplot/README.md) |
+| [gnuplot](gnuplot) | [Official doc](https://github.com/torch/gnuplot) |
 | [gfx.js](gfx.js) | [Official doc](https://github.com/clementfarabet/gfx.js/blob/master/README.md) |
