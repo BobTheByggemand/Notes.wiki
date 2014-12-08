@@ -44,7 +44,7 @@ end
 dttTrain = torch.Tensor(datTrain)
 
 gnuplot.axis({0, 200, 70, 100})
-gnuplot.plot({dttTest}, {dttTrain})
+gnuplot.plot({dttTest}, {dttTrain}, '.')
 gnuplot.plotflush()
 gnuplot.closeall()
 sys.ls()
