@@ -1,6 +1,7 @@
 # Lua Packages #
 
 | Package | Official doc |
+|----------|----------------|
 | [image](image) | [Official doc]() |
 | [lfs](lfs) | [Official doc]() |
 | [nn](nn) | [Official doc](https://github.com/torch/nn/README.md) |
