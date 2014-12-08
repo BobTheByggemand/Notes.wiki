@@ -50,4 +50,5 @@ gnuplot.closeall()
 sys.ls()
 imTest = image.load('tt.png')
 gfx.image(imTest)
+
 ```
