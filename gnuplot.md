@@ -23,19 +23,31 @@ sys = require 'sys'
 gfx = require 'gfx.js'
 
 gnuplot.setterm('png')
-gnuplot.pngfigure("test.png")
+gnuplot.pngfigure("tt.png")
 
-fl = io.open('test.log')
-dt = {}
-if fl then
-    for line in fl:lines() do
-        table.insert(dt, tonumber(line))
+fpTest = io.open('test.log')
+datTest = {}
+if fpTest then
+    for line in fpTest:lines() do
+        table.insert(datTest, tonumber(line))
     end
 end
+dttTest = torch.Tensor(datTest)
 
-gnuplot.plot(dt)
+fpTrain = io.open('train.log')
+datTrain = {}
+if fpTrain then
+    for line in fpTrain:lines() do
+        table.insert(datTrain, tonumber(line))
+    end
+end
+dttTrain = torch.Tensor(datTrain)
+
+gnuplot.axis({0, 200, 70, 100})
+gnuplot.plot({dttTest}, {dttTrain})
 gnuplot.plotflush()
+gnuplot.closeall()
 sys.ls()
-imTest = image.load('test.png')
+imTest = image.load('tt.png')
 gfx.image(imTest)
 ```
