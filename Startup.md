@@ -30,6 +30,8 @@ th> gfx.listservers()
 
 ### startup.lua ###
 
+Use with ``th -i startup.lua``
+
 ```lua
 gfx = require 'gfx.js'
 gfx.startserver()
