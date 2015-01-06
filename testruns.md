@@ -1,5 +1,7 @@
 ### Test runs ###
 
+**Remember to use ``export OMP_NUM_THREADS=1``**
+
 | Command | Max test result | Max at iteration |
 |---------|-----------------|------------------|
 | th -i doall.lua -size small -batchSize 10 -save results-BS10 | 87.75% | 97 |
