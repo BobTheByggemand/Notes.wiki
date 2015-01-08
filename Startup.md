@@ -1,3 +1,6 @@
+## Very important ##
+**Remember to use ``export OMP_NUM_THREADS=1``**
+
 ### Start/stop gfx server from linux command line ###
 
 ```
