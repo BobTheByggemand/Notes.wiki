@@ -2,6 +2,21 @@
 
 **Remember to use ``export OMP_NUM_THREADS=1``**
 
+Gender 64x64
+
+| Jit | BS | IOD | FR | Max | Epochs | Time to max |
+|-----|----|-----|----|-----|--------|-------------|
+|   2 |  1 |  20 | 50 | 88.177% | 10 | 7 mins 56 secs |
+|   2 |  5 |  20 | 50 | 88.531% | 31 | 22 mins 32 secs |
+|   2 | 10 |  20 | 50 | 88.34% | 36 | 26 mins 2 secs |
+|  10 |  1 |  20 | 50 | 87.589% | 3 | 11 mins 31 secs |
+|  10 |  5 |  20 | 50 | 87.893% | 7 | 25 mins 20 secs |
+|  10 | 10 |  20 | 50 | 88.085% | 9 | 32 mins 37 secs |
+|  10 | 25 |  20 | 50 | 87.961% | 37 | 2 hours 13 mins 15 secs |
+|   0 |  5 |  30 | 50 | 86.542% | 35 | 12 mins 39 secs |
+|   0 |  5 |  20 | 50 | 87.14% | 43 | 15 mins 36 secs |
+|   0 |  5 |  20 | 40 | % |  |  mins  secs |
+
 | Result | Command |
 |--------|---------|
 | results-BS01   | th -i doall.lua -threads 1 -save results-BS01   -size small -batchSize  1 |
@@ -16,15 +31,3 @@
 | results-BS05   | 87.9%   | 50 | 2 hours 33 mins 46 secs | 3 mins  6.3 secs |
 | results-BS10   | 87.75%  | 97 |                         |                  |
 | results-F-BS01 | 92.302% |  5 |                         |                  |
-
-Gender 64x64
-
-| Jit | BS | IOD | FR | Max | Epochs | Time to max |
-|-----|----|-----|----|-----|--------|-------------|
-|   2 |  1 |  20 | 50 | 88.177% | 10 | 7 mins 56 secs |
-|   2 |  5 |  20 | 50 | 88.531% | 31 | 22 mins 32 secs |
-|   2 | 10 |  20 | 50 | 88.34% | 36 | 26 mins 2 secs |
-|  10 |  1 |  20 | 50 | 87.589% | 3 | 11 mins 31 secs |
-|  10 |  5 |  20 | 50 | 87.893% | 7 | 25 mins 20 secs |
-|  10 | 10 |  20 | 50 | 88.085% | 9 | 32 mins 37 secs |
-|  10 | 25 |  20 | 50 | 87.961% | 37 | 2 hours 13 mins 15 secs |
