@@ -4,6 +4,8 @@
 
 Gender 64x64
 
+``th -i doall.lua -save results-G-J05-E20-F50-BS03 -batchSize 3 -data gender -type cuda``
+
 | Jit | IOD | FR | BS | Max | Epochs | Time to max |
 |-----|-----|----|----|-----|--------|-------------|
 |   0 |  20 | 40 |  5 | 87.01% | 31 | 11 mins 15 secs |
