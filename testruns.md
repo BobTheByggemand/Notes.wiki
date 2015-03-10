@@ -5,6 +5,7 @@
 Gender 64x64
 
 ``th doall.lua -save results-G-J05-E20-F50-BS03 -batchSize 3 -data gender -type cuda``
+``th doall.lua -dataDir G-J00-E20-F50 -batchSize 1 -data gender -type cuda``
 
 | Jit | IOD | FR | BS | Max     | Epochs | Time to max     |
 |----:|----:|---:|---:|--------:|-------:|----------------:|
