@@ -28,6 +28,27 @@ Gender 64x64
 |  10 |  20 | 50 | 10 | 88.085% |      9 | 32 mins 37 secs |
 |  10 |  20 | 50 | 25 | 87.961% |     37 | 2 hours 13 mins 15 secs |
 
+Raw (stopped after 30 mins):
+
+| Jit                        | Max     | Epochs | Time to max     |
+|----------------------------|--------:|-------:|----------------:|
+| results-G-J00-E15-F50-BS01 | **94.267%** |     58 | 27 mins 11 secs |
+| results-G-J00-E15-F50-BS03 | 93.936% |     62 | 27 mins 14 secs |
+| results-G-J00-E15-F50-BS05 | 93.881% |     57 | 24 mins 36 secs |
+| results-G-J00-E15-F50-BS07 | 93.743% |     69 | 29 mins 33 secs |
+| results-G-J00-E15-F50-BS09 | 93.743% |     69 | 29 mins 47 secs |
+| results-G-J05-E15-F50-BS01 | **94.311%** |      6 | 14 mins 1 secs |
+| results-G-J05-E15-F50-BS03 | 93.622% |     12 | 26 mins 17 secs |
+| results-G-J05-E15-F50-BS05 | 93.693% |     14 | 30 mins 23 secs |
+| results-G-J05-E15-F50-BS07 | 93.567% |     14 | 29 mins 56 secs |
+| results-G-J05-E15-F50-BS09 | 93.462% |     14 | 30 mins 8 secs |
+| results-G-J05-E20-F50-BS01 | 93.842% |      5 | 11 mins 39 secs |
+| results-G-J05-E20-F50-BS03 | 93.991% |     12 | 26 mins 20 secs |
+| results-G-J05-E20-F50-BS05 | 93.787% |     14 | 30 mins 13 secs |
+| results-G-J05-E20-F50-BS07 | 93.258% |     11 | 23 mins 31 secs |
+| results-G-J05-E20-F50-BS09 | 93.153% |     13 | 27 mins 55 secs |
+
+
 | Result | Command |
 |--------|---------|
 | results-BS01   | th -i doall.lua -threads 1 -save results-BS01   -size small -batchSize  1 |
