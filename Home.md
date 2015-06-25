@@ -4,6 +4,8 @@ I'm still trying to figure out how to structure stuff...
 
 ## Stuff ##
 
+[Personal stuff](PersoStuff)
+
 [Unofficial Lua FAQ](http://www.luafaq.org/)
 
 [Lua-users wiki](http://lua-users.org/wiki/)
