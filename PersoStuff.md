@@ -1,6 +1,6 @@
 # Personal Stuff
 
-## TP-Link modem/router with Free
+## TP-Link TD-W8970 modem/router with Free
 
 How to set up a TP-Link modem/router to work on a Free ADSL connection when your Freebox is dead and you are waiting for a new one?
 
