@@ -1,4 +1,33 @@
 # Personal Stuff
 
-## How to set up a TP-Link modem/router to work on a Free ADSL connection when your Freebox is dead and you are waiting for a new one
+## TP-Link modem/router with Free
 
+How to set up a TP-Link modem/router to work on a Free ADSL connection when your Freebox is dead and you are waiting for a new one?
+
+* First, check whether your modem supports VDSL2 (and not "just" ADSL2+). If it doesn't, you should first switch your line to ADSL2+ via your "Espace abonné" on https://subscribe.free.fr/login/
+  * Go to "Ma Freebox"
+  * Go to "Gestion de la synchronisation en VDSL2"
+  * Make sure you are in mode "désactivé"
+* Get your IP address from Free ("Espace abonné" -> "Ma Freebox" -> "Afficher mon adresse IP")
+* Connect modem to DSL cable (RJ11)
+* Connect modem to power
+* Turn on modem
+* The "fork" light on the modem (the second light from the left just next to the power light) should start flashing first slowly, then quickly, then slowly again, then quickly again and then finally stay fully lit. If you reach the fully lit phase, it means the modem has succeeded in connecting to ADSL.
+* Connect a PC to the modem via an ethernet cable (or via WiFi if you know the password of the modem's WiFi)
+* Open a web browser
+* Go to tplinkmodem.net (CHECK THIS) - you should now get the configuration interface
+* Log in with admin/admin
+* Go to "Quick Setup" (at the top of the menu on the left)
+* You can attempt an automatic setup, but it probably won't work
+* If automatic setup doesn't work, select country France and Paris time.
+* On the next screen you need to:
+  * select your ISP. Choose "Free (VC-MUX)" (CHECK THIS), the fourth option (I think)
+  * set VPI to 8 and VCI to 36 (not 35)
+  * set connection type (???) to IPoA
+* On the next screen you need to set the various IP addresses
+  * Your IP address obtained from Free: a.b.c.d (values reused for Gateway)
+  * Subnet Mask: 255.255.255.0
+  * Gateway: a.b.c.254
+  * DNS Server: 212.27.40.240
+  * Secondary DNS Server: 212.27.40.241
+* Click OK and wait a little - you should see a check-list being checked. Last item (WiFi) might take a little time. When done, your connection should work.
