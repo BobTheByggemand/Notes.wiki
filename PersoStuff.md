@@ -31,3 +31,10 @@ How to set up a TP-Link modem/router to work on a Free ADSL connection when your
   * DNS Server: 212.27.40.240
   * Secondary DNS Server: 212.27.40.241
 * Click OK and wait a little - you should see a check-list being checked. Last item (WiFi) might take a little time. When done, your connection should work.
+
+Information obtained at:
+* http://forum.universfreebox.com/viewtopic.php?p=430522
+* http://www.universfreebox.com/article/13252/Configurer-un-modem-ADSL-2-en-attendant-sa-Freebox-Revolution
+
+How to get your files on the HD of your Freebox when connection is dead
+* http://laselec.net/recuperer-ses-fichier-sur-le-disque-de-la-freebox-v6-apres-resiliation/
