@@ -1,5 +1,18 @@
 # Personal Stuff
 
+## Using Rally dev
+
+To your reporting:
+* Log into Rally dev
+* Click the house in the top taskbar. Then click "timesheet"
+* Click the item in the taskbar to the left of the house and select "Nice" in the drop-down list.
+* Go to the week for which you are doing reporting. Click "Add my tasks" (to make sure you have all your current tasks available). The tasks that will be added (if not already present) are the ones existing in the current iteration that have you as owner. There can only be one owner per task so if you need to work on the same task as somebody else, you need to duplicate the task so you can each be owner of a copy.
+* If the task you need to book time to is not present, it either means that the task does not exist or that you are not owner of the task. You first need to find (or create) the user-story that should contain your task. If that user-story exists in another iteration than the one you are reporting to, you need to move the US to where you need it. If you are reporting to a previous iteration (what, are you late???) and the US has already been moved to the current iteration, you can move the US back to where you need to report, add the task you need, go and book time to the task (after having done "Add my tasks"), and then go back to the US and move it back to the current iteration. All this can be done via the "Portfolio | Portfolio Items" menu. Use the looking glass in the top right corner to find the US you need.
+* Once you are on the right US, you can move it to another iteration if needed by changing the combo-box in the middle of the screen (in the "Schedule" pane) and clicking "Done" in the top right corner.
+* Then you click the "Tasks" tab in the upper left corner to get to ... the tasks tab. Here you can add a new task by entering its name in the "New task" field on the upper left side. Then you click "add with details" and on the new screen that appears, you set the owner in the top right corner. Then "done" or "save" or ...
+* Then you go back to your timesheet, click "Add my tasks", and the task should appear. Remember, that if this whole thing concerns a previous iteration, you must then book some time to the new task to "fix it" to the previous iteration, and then go back to the US and change its iteration back to the current one - unless the US actually belonged to the previous iteration.
+
+
 ## TP-Link TD-W8970 modem/router with Free
 
 How to set up a TP-Link modem/router to work on a Free ADSL connection when your Freebox is dead and you are waiting for a new one?
