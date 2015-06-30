@@ -2,7 +2,7 @@
 
 ## Using Rally dev
 
-To your reporting:
+To do your reporting:
 * Log into Rally dev
 * Click the house in the top taskbar. Then click "timesheet"
 * Click the item in the taskbar to the left of the house and select "Nice" in the drop-down list.
