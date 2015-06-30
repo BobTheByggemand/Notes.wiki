@@ -37,4 +37,6 @@ Information obtained at:
 * http://www.universfreebox.com/article/13252/Configurer-un-modem-ADSL-2-en-attendant-sa-Freebox-Revolution
 
 How to get your files on the HD of your Freebox when connection is dead
+* BEFORE YOU LOSE YOUR CONNECTION (I.E. TODAY!!!): Setup access to your box from the outside. If it makes you feel safer, use a very long complicated password that you store somewhere safe.
+* When your connection dies (either because your subscription has expired or because lightning has struck somewhere close to you), you connect your Freebox directly to your PC with a RJ45 cable.
 * http://laselec.net/recuperer-ses-fichier-sur-le-disque-de-la-freebox-v6-apres-resiliation/
