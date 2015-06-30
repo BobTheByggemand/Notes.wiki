@@ -39,4 +39,7 @@ Information obtained at:
 How to get your files on the HD of your Freebox when connection is dead
 * BEFORE YOU LOSE YOUR CONNECTION (I.E. TODAY!!!): Setup access to your box from the outside. If it makes you feel safer, use a very long complicated password that you store somewhere safe.
 * When your connection dies (either because your subscription has expired or because lightning has struck somewhere close to you), you connect your Freebox directly to your PC with a RJ45 cable.
+* Then make sure your Freebox is ping'able on the default address: 192.168.0.254 - if it isn't either the cable is badly connected or you're screwed because you changed the IP address of your box and you forgot to write it down...
+* Using your favorite web-browser, connect to http://192.168.0.254 - you will get a message saying that there is a problem with the connection. There should be a red "Free" button in the lower left corner. Click that.
+* By default you will be connected as guest. By trying to access something that would normally be protected, you should be asked for your credentials. This will be the credentials used for access from the outside. Once you are in, you should have access to a place where you can get hold of your files and another place, where you can format the hard disk of the box. Formatting your hard disk is a good idea if you a asked to send your box back to Free and you have personal or pirated (what??) stuff on the box.
 * http://laselec.net/recuperer-ses-fichier-sur-le-disque-de-la-freebox-v6-apres-resiliation/
