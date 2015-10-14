@@ -12,4 +12,5 @@ doBEE --bee GalleryBEE.xml --rootDir . --v
 Create FIVE image enrollment file:
 ```sh
 doFiveImageEnroll --bee GalleryBEE.xml --rootDir . --v --display
+doFiveImageGalleryFinalize
 ```
