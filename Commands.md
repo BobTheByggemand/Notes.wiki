@@ -17,5 +17,5 @@ Create FIVE image enrollment file:
 ```sh
 cd /mnt/4TB/image-db/Home-Office-FALL/
 doFiveImageEnroll -bee gallery-bee.xml -v -display -enrollDir .
-doFiveImageGalleryFinalize
+doFiveImageGalleryFinalize -enrollDir .
 ```
