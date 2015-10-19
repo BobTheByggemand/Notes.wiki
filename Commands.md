@@ -3,14 +3,19 @@
 ## Starting a new image gallery
 Create a BEE gallery from a directory of images:
 ```sh
-createBEEStillFaceGallery --beeFilePath GalleryBEE.xml --rootDir Images/Gallery --imageDir Images/Gallery --parseFilenameForActualId --v
+cd /mnt/4TB/image-db/Home-Office-FALL/
+createBEEStillFaceGallery -bee gallery-bee.xml -imageDir Images/Gallery -dataSet fall
 ```
+
 Display images in gallery (sanity check):
 ```sh
-doBEE --bee GalleryBEE.xml --rootDir . --v
+cd /mnt/4TB/image-db/Home-Office-FALL/
+doBEE -bee gallery-bee.xml -viewAll
 ```
+
 Create FIVE image enrollment file:
 ```sh
-doFiveImageEnroll --bee GalleryBEE.xml --rootDir . --v --display
+cd /mnt/4TB/image-db/Home-Office-FALL/
+doFiveImageEnroll -bee gallery-bee.xml -v -display -enrollDir .
 doFiveImageGalleryFinalize
 ```
