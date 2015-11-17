@@ -1,6 +1,8 @@
 # Commands
 
-## Starting a new image gallery
+## Starting a new pasc image gallery
+
+## Starting a new FALL image gallery
 Create a BEE gallery from a directory of images:
 ```sh
 cd /mnt/4TB/image-db/Home-Office-FALL/
