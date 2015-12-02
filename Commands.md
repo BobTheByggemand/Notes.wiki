@@ -5,13 +5,13 @@ Create FIVE image enrollment files (you can set the enrollment directory to some
 ```sh
 cd /mnt/nas/db/pasc/
 mkdir /mnt/4TB/test/pasc
-doFiveImageEnroll -bee still_gallery.265.BEE.xml -v -display -enrollDir /mnt/4TB/test/pasc
-doFiveImageGalleryFinalize -enrollDir /mnt/4TB/test/pasc
+doFiveImageEnroll -bee still_gallery.265.BEE.xml -v -display -enrollDir /mnt/4TB/test/pasc -l /mnt/4TB/test/pasc/log.enroll.txt
+doFiveImageGalleryFinalize -enrollDir /mnt/4TB/test/pasc -l /mnt/4TB/test/pasc/log.final.txt
 
 cd /mnt/image-db/PoliceData/
 mkdir /mnt/4TB/test/PoliceData
-doFiveImageEnroll -bee still_gallery.20265.BEE.xml -v -display -enrollDir /mnt/4TB/test/PoliceData
-doFiveImageGalleryFinalize -enrollDir /mnt/4TB/test/PoliceData
+doFiveImageEnroll -bee still_gallery.20265.BEE.xml -v -display -enrollDir /mnt/4TB/test/PoliceData -l /mnt/4TB/test/PoliceData/log.enroll.txt
+doFiveImageGalleryFinalize -enrollDir /mnt/4TB/test/PoliceData -l /mnt/4TB/test/PoliceData/log.final.txt
 ```
 The two BEE files use absolute paths to the images starting from /mnt/nas for the pasc data and /mnt/image-db/ for the Police data.
 
