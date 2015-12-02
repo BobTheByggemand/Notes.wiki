@@ -15,6 +15,14 @@ doFiveImageGalleryFinalize -enrollDir /mnt/4TB/test/PoliceData -l /mnt/4TB/test/
 ```
 The two BEE files use absolute paths to the images starting from /mnt/nas for the pasc data and /mnt/image-db/ for the Police data.
 
+```sh
+cd /mnt/nas/db/pasc/
+doFiveVideoToStillSearch -pasc -enrollDir /mnt/4TB/test/pasc -l /mnt/4TB/test/pasc/log.search.txt
+
+cd /mnt/image-db/PoliceData/
+doFiveVideoToStillSearch -pasc -enrollDir /mnt/4TB/test/PoliceData -l /mnt/4TB/test/PoliceData/log.search.txt
+```
+
 ## Starting a new FALL image gallery
 Create a BEE gallery from a directory of images:
 ```sh
