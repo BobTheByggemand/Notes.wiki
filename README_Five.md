@@ -27,7 +27,7 @@ The _${PAPILLON\_INSTALL\_DIR}_ has a few child directories.  For the FIVE integ
 
 First, set the _PAPILLON\_INSTALL\_DIR_ (for example, in bash shell)
 
- * export _PAPILLON\_INSTALL\_DIR=/home/derek/libFIVE_digitalbarriers\_V\_07_  (set as appropriate)
+ * export _PAPILLON\_INSTALL\_DIR=_ (set as appropriate)
 
 It is important to set the _LD\_LIBRARY\_PATH_ to where all the libraries are located for both linking and run-time.
 
